@@ -1,0 +1,73 @@
+
+**Project Title:** Network Intrusion Detection System (NIDS) Using Snort
+**Student:** Mohammed Samih
+
+---
+
+## 1. Introduction
+
+In the second month of the project, I focused on learning how to write my own Snort rules, test them with different types of attacks, and improve the accuracy of detection. This helped me move from just using Snort’s default rules to creating customized ones.
+
+---
+
+## 2. Objectives
+
+* Learn Snort rule syntax.
+* Create and add custom rules.
+* Simulate attacks like **port scans** and **SSH brute force**.
+* Check for **false positives** (wrong alerts).
+* Improve rules for better accuracy.
+---
+
+## 3. Work Done
+
+### Week 1 – Writing Rules
+
+* Learned the structure of Snort rules.
+* Created two custom rules:
+
+  * One to detect **TCP port scans**.
+  * One to detect **SSH brute force attempts**.
+* Added the rules to Snort’s configuration.
+
+### Week 2 – Testing with Attacks
+
+* Simulated a **port scan** using `nmap`.
+* Simulated an **SSH brute force attack**.
+* Snort successfully generated alerts for both attacks.
+
+### Week 3 – Reducing False Alerts
+
+* Checked logs for **false positives**.
+* Removed or tuned rules that were too noisy.
+* Improved the accuracy of detection.
+
+### Week 4 – Documentation
+
+* Collected alerts and screenshots.
+* Wrote a short report about custom rules, attack tests, and results.
+
+---
+
+## 4. Deliverables
+
+* Custom Snort rules.
+* Alerts from simulated attacks.
+* False positive analysis.
+* Report with results and screenshots.
+
+---
+
+## 5. Learning Outcomes
+
+* Learned how to **write and use Snort rules**.
+* Understood how to simulate and detect real-world attacks.
+* Gained experience in checking and reducing false alerts.
+* Improved knowledge of tuning NIDS for better performance.
+
+---
+
+## 6. Conclusion
+
+In Month 2, I successfully moved from basic Snort usage to **customized detection**. By writing my own rules and testing them with attacks, I learned how to make Snort more accurate and effective. This phase prepared me for the next stage of the project, where I will work on advanced alert management and visualization.
+
